@@ -10,8 +10,10 @@ I am a civil engineer and a researcher who works in the field of structural reli
 1. [Sequential compounding method](https://github.com/nophibiton/StructuralReliability/tree/main/1.%20Sequential%20Compounding%20Method)
 2. [System reliability analysis using linear programming](https://github.com/nophibiton/StructuralReliability/tree/main/2.%20System%20reliability%20bounds%20using%20LP)
 3. [AK-MCS Active Learning reliability method using Kriging and MCS](https://github.com/nophibiton/StructuralReliability/tree/main/3.%20AK-MCS%20Active%20Learning%20reliability%20method)
-4. [[Example] System reliability analysis of bridge network](https://github.com/nophibiton/StructuralReliability/tree/main/%5BExample%5D%20System%20reliability%20analysis%20of%20bridge%20network)
-5. [[Example] Coupling of ZEUS-NL and FERUM](https://github.com/nophibiton/StructuralReliability/tree/main/%5BExample%5D%20Coupling%20of%20ZEUS-NL%20and%20FERUM)
+4. [First-order reliability method for estimating system reliability](https://github.com/nophibiton/StructuralReliability/tree/main/4.%20First-order%20reliability%20method%20for%20estimating%20system%20reliability/)
+5. [Improved-HLRF](https://github.com/nophibiton/StructuralReliability/tree/main/5.%20Improved-HLRF/)
+6. [[Example] System reliability analysis of bridge network](https://github.com/nophibiton/StructuralReliability/tree/main/%5BExample%5D%20System%20reliability%20analysis%20of%20bridge%20network)
+7. [[Example] Coupling of ZEUS-NL and FERUM](https://github.com/nophibiton/StructuralReliability/tree/main/%5BExample%5D%20Coupling%20of%20ZEUS-NL%20and%20FERUM)
 
 **[Structural Optimization](https://github.com/nophibiton/StructuralOptimization/tree/main):**
 1. [Engineering Design Optimization](https://github.com/nophibiton/StructuralOptimization/tree/main/engineering-design-optimization)
