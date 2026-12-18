@@ -40,7 +40,7 @@ I am a civil engineer and a researcher who works in the field of structural reli
 ### :mortar_board: Online courses I finished previously:
 
 **2026**
-- [Bayesian Inference Fundamentals](https://www.coursera.org/organizations/c4c-universidade-de-sao-paulo-br)
+- [Bayesian Inference Fundamentals](https://www.coursera.org/account/accomplishments/verify/JB0BDSLM1BHH)
 
 **2025**
 - [The Data Scientist’s Toolbox](https://www.coursera.org/account/accomplishments/verify/07DH29P2M9BH)
